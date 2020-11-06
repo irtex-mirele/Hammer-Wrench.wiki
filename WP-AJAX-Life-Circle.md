@@ -1,0 +1,1 @@
+![AJAX](https://i.ibb.co/xGGZZ3F/Mirele-WP-Ajax.jpg)
